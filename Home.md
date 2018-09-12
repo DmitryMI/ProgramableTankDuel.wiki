@@ -12,9 +12,9 @@ Welcome to the ProgramableTankDuel wiki!
 
 ## **Global static classes**
 
-[Tank](Tank_class)
+[Tank](Tank_class) - Allows script to controll it's own tank
 
-[BattleGround](BattleGround_class)
+[BattleGround](BattleGround_class) - Provides the script with data about other objects
 
-Out
+[Out](Out_class) - Can be used to print text messages to screen
 
