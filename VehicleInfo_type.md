@@ -16,7 +16,7 @@
 
 ## Public properties
 
-**Color Color {get;}** - team colo of vehicle
+**Color Color {get;}** - team color of vehicle
 
 **float HP {get;}** - health points of this vehicle
 
