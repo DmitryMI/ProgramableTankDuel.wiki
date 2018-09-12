@@ -1,4 +1,4 @@
-### **Obstacle**
+# **Obstacle**
 
 ## Public properties
 
