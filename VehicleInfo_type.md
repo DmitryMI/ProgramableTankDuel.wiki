@@ -18,8 +18,10 @@
 
 **Color Color {get;}** - team colo of vehicle
 
+**float HP {get;}** - health points of this vehicle
+
+## Public methods
+
 **bool IsAlly(Color color)** - checks if this vehicle is allied to tanks with color 'color'
 
 **bool IsAllyInfo(VehicleInfo other)** - checks if this vehicle is allied to 'other' vehicle
-
-**float HP {get;}** - health points of this vehicle
