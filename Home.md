@@ -14,7 +14,7 @@ Welcome to the ProgramableTankDuel wiki!
 
 [Tank](Tank_class)
 
-BattleGround
+[BattleGround](BattleGround_class)
 
 Out
 
