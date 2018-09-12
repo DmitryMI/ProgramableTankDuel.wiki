@@ -1,6 +1,6 @@
 Welcome to the ProgramableTankDuel wiki!
 
-### **Lua API**
+# **Lua API**
 
 ## **Global functions**
 
