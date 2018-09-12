@@ -12,7 +12,7 @@ Welcome to the ProgramableTankDuel wiki!
 
 **Global static classes**
 
-[Tank](Tank static class)
+[Tank](2)
 
 BattleGround
 
