@@ -1,3 +1,4 @@
+### **Tank class**
 This class allows Lua script to controll the tank
 
 **Public methods**
