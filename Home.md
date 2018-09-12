@@ -20,8 +20,8 @@ Welcome to the ProgramableTankDuel wiki!
 
 ## **Special data types**
 
-(Obstacle)[Obstacle_type] - base type for all objects
+[Obstacle](Obstacle_type) - base type for all objects
 
-(VehicleInfo)[VehicleInfo_type] - derived from Obstacle. Describes tanks or other mobile mechanical objects
+[VehicleInfo](VehicleInfo_type) - derived from Obstacle. Describes tanks or other mobile mechanical objects
 
-(ReleasedShell)[ReleasedShell_type] - derived from Obstacle. Describes flying shells
+[ReleasedShell](ReleasedShell_type) - derived from Obstacle. Describes flying shells
