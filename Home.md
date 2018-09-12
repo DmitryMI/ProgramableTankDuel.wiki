@@ -18,3 +18,10 @@ Welcome to the ProgramableTankDuel wiki!
 
 [Out](Out_class) - Can be used to print text messages to screen
 
+## **Special data types**
+
+(Obstacle)[Obstacle_type] - base type for all objects
+
+(VehicleInfo)[VehicleInfo_type] - derived from Obstacle. Describes tanks or other mobile mechanical objects
+
+(ReleasedShell)[ReleasedShell_type] - derived from Obstacle. Describes flying shells
